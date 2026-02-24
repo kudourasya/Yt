@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PR IPM SMA Muhammadiyah Ngluwar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+        .tab-btn.active { border-bottom: 4px solid #2563eb; color: #2563eb; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-white/90 backdrop-blur-md text-gray-700 p-4 sticky top-0 z-50 shadow-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img src="https://upload.wikimedia.org/wikipedia/id/0/05/Logo_IPM.png" alt="Logo IPM" class="h-10">
+                <h1 class="text-xl font-bold tracking-tight text-blue-900">PR IPM SMA MUH NGLUWAR</h1>
+            </div>
+            <ul class="hidden md:flex space-x-6 text-xs font-bold uppercase tracking-widest text-gray-500">
+                <li><a href="#home" class="hover:text-blue-600 transition">Home</a></li>
+                <li><a href="#proker" class="hover:text-blue-600 transition">Proker</a></li>
+                <li><a href="#struktur" class="hover:text-blue-600 transition">Struktur</a></li>
+                <li><a href="#dokumentasi" class="hover:text-blue-600 transition">Dokumentasi</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="py-16 bg-gradient-to-br from-blue-800 to-blue-950 text-white px-4">
+        <div class="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="text-center lg:text-left">
+                <h2 class="text-4xl lg:text-6xl font-black mb-6 leading-tight">Nuun Wal Qolami Wamaa Yasthuruun</h2>
+                <p class="text-lg opacity-80 max-w-xl mx-auto lg:mx-0 font-light italic">"Pena Muhammad di Tangan Pelajar Ngluwar"</p>
+                <div class="mt-8">
+                    <a href="#proker" class="bg-blue-600 text-white px-8 py-4 rounded-full font-bold hover:bg-blue-500 transition shadow-xl inline-block">Lihat Program Kerja</a>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-2 gap-4">
+    <div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-center flex flex-col justify-center min-h-[100px] group hover:bg-white/20 transition-all duration-300 animate-fadeInUp" style="animation-delay: 0.1s;">
+        <p class="text-[10px] font-bold text-blue-300 uppercase mb-1 group-hover:text-white transition-colors">Ketua Umum</p>
+        <h3 class="font-bold text-base truncate transform group-hover:-translate-y-1 transition-transform">Nama Ketua</h3>
+    </div>
+    <div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-center flex flex-col justify-center min-h-[100px] group hover:bg-white/20 transition-all duration-300 animate-fadeInUp" style="animation-delay: 0.2s;">
+        <p class="text-[10px] font-bold text-blue-300 uppercase mb-1 group-hover:text-white transition-colors">Wakil Ketua</p>
+        <h3 class="font-bold text-base truncate transform group-hover:-translate-y-1 transition-transform">Nama Wakil</h3>
+    </div>
+    <div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-center flex flex-col justify-center min-h-[100px] group hover:bg-white/20 transition-all duration-300 animate-fadeInUp" style="animation-delay: 0.3s;">
+        <p class="text-[10px] font-bold text-blue-300 uppercase mb-1 group-hover:text-white transition-colors">Sekretaris</p>
+        <h3 class="font-bold text-base truncate transform group-hover:-translate-y-1 transition-transform">Nama Sekretaris</h3>
+    </div>
+    <div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-center flex flex-col justify-center min-h-[100px] group hover:bg-white/20 transition-all duration-300 animate-fadeInUp" style="animation-delay: 0.4s;">
+        <p class="text-[10px] font-bold text-blue-300 uppercase mb-1 group-hover:text-white transition-colors">Bendahara</p>
+        <h3 class="font-bold text-base truncate transform group-hover:-translate-y-1 transition-transform">Nama Bendahara</h3>
+    </div>
+</div>
+                <div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-center flex flex-col justify-center min-h-[100px]">
+                    <p class="text-[10px] font-bold text-blue-300 uppercase mb-1">Bendahara</p>
+                    <h3 class="font-bold text-base truncate">Nama Bendahara</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proker" class="py-20 container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-10 text-blue-900 uppercase tracking-tighter italic underline decoration-blue-500">Program Kerja</h2>
+        <div class="flex flex-wrap justify-center border-b border-gray-200 mb-8 gap-4">
+            <button onclick="openTab(event, 'bpi')" class="tab-btn active px-4 py-2 font-bold transition uppercase text-xs">Pimpinan Inti</button>
+            <button onclick="openTab(event, 'perkaderan')" class="tab-btn px-4 py-2 font-bold transition uppercase text-xs">Perkaderan</button>
+            <button onclick="openTab(event, 'pip')" class="tab-btn px-4 py-2 font-bold transition uppercase text-xs">PIP</button>
+        </div>
+
+        <div id="bpi" class="tab-content active animate-pulse-once">
+            <div class="bg-white p-6 rounded-3xl shadow-lg border-l-8 border-blue-600">
+                <h4 class="font-black text-blue-900 mb-4 uppercase">Agenda Strategis BPI</h4>
+                <p class="text-gray-600 leading-relaxed">• Konsolidasi internal organisasi.<br>• Manajemen keuangan transparan.<br>• Administrasi digital terpadu.</p>
+            </div>
+        </div>
+        
+        <div id="perkaderan" class="tab-content">
+            <div class="bg-white p-6 rounded-3xl shadow-lg border-l-8 border-blue-400">
+                <h4 class="font-black text-blue-900 mb-4 uppercase">Bidang Perkaderan</h4>
+                <p class="text-gray-600 leading-relaxed">• FORTASI (Forum Taaruf Siswa).<br>• Latihan Dasar Kepemimpinan.<br>• Upgrading Skill Kader.</p>
+            </div>
+        </div>
+
+        <div id="pip" class="tab-content text-center py-10 text-gray-400">Konten PIP sedang disiapkan...</div>
+    </section>
+
+    <section id="struktur" class="py-20 bg-blue-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-900">STRUKTUR BIDANG</h2>
+            
+            <div class="mb-16">
+                <h3 class="text-xl font-black text-blue-700 mb-8 flex items-center justify-center text-center">
+                    <span class="hidden md:block h-[2px] w-12 bg-blue-600 mr-4"></span> 
+                    BIDANG PERKADERAN 
+                    <span class="hidden md:block h-[2px] w-12 bg-blue-600 ml-4"></span>
+                </h3>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+    <div class="bg-white p-6 rounded-3xl shadow-md border-b-4 border-blue-600 text-center flex flex-col justify-center min-h-[120px] group hover:shadow-xl hover:border-blue-400 transition-all duration-300">
+        <p class="text-[10px] font-bold text-blue-600 uppercase mb-2">Ketua Bidang</p>
+        <h4 class="font-bold text-base md:text-lg group-hover:text-blue-700 transform group-hover:scale-105 transition-all">Nama Kabid</h4>
+    </div>
+    
+    <div class="bg-white p-6 rounded-3xl shadow-md text-center flex flex-col justify-center min-h-[120px] group hover:shadow-xl transition-all duration-300">
+        <p class="text-[10px] font-bold text-gray-400 uppercase mb-2 group-hover:text-blue-400">Anggota 1</p>
+        <h4 class="font-bold text-base md:text-lg transform group-hover:translate-x-1 transition-transform">Nama Anggota</h4>
+    </div>
+    
+    <div class="bg-white p-6 rounded-3xl shadow-md text-center flex flex-col justify-center min-h-[120px] group hover:shadow-xl transition-all duration-300">
+        <p class="text-[10px] font-bold text-gray-400 uppercase mb-2 group-hover:text-blue-400">Anggota 2</p>
+        <h4 class="font-bold text-base md:text-lg transform group-hover:translate-x-1 transition-transform">Nama Anggota</h4>
+    </div>
+    
+    <div class="bg-white p-6 rounded-3xl shadow-md text-center flex flex-col justify-center min-h-[120px] group hover:shadow-xl transition-all duration-300">
+        <p class="text-[10px] font-bold text-gray-400 uppercase mb-2 group-hover:text-blue-400">Anggota 3</p>
+        <h4 class="font-bold text-base md:text-lg transform group-hover:translate-x-1 transition-transform">Nama Anggota</h4>
+    </div>
+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dokumentasi" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-blue-900">DOKUMENTASI</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-2xl shadow-lg group relative bg-gray-200">
+                    <img src="images/dok1.jpg" alt="Kegiatan 1" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/80 to-transparent text-white">
+                        <p class="font-bold">Nama Kegiatan 1</p>
+                        <p class="text-xs opacity-75">Deskripsi singkat kegiatan...</p>
+                    </div>
+                </div>
+                
+                <div class="overflow-hidden rounded-2xl shadow-lg group relative bg-gray-200">
+                    <img src="images/dok2.jpg" alt="Kegiatan 2" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/80 to-transparent text-white">
+                        <p class="font-bold">Nama Kegiatan 2</p>
+                        <p class="text-xs opacity-75">Deskripsi singkat kegiatan...</p>
+                    </div>
+                </div>
+                
+                <div class="overflow-hidden rounded-2xl shadow-lg group relative bg-gray-200">
+                    <img src="images/dok3.jpg" alt="Kegiatan 3" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/80 to-transparent text-white">
+                        <p class="font-bold">Nama Kegiatan 3</p>
+                        <p class="text-xs opacity-75">Deskripsi singkat kegiatan...</p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer class="bg-blue-950 text-white py-12 px-4">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
+            <div class="flex flex-col md:flex-row items-center gap-6">
+                <img src="https://upload.wikimedia.org/wikipedia/id/0/05/Logo_IPM.png" class="h-20 brightness-0 invert" alt="Logo IPM">
+                <div>
+                    <h4 class="font-black text-xl italic uppercase">PR IPM SMA Muhammadiyah Ngluwar</h4>
+                    <p class="text-sm text-blue-400">Berilmu, Beriman, Beramal.</p>
+                </div>
+            </div>
+            <div class="text-xs text-blue-500 uppercase font-bold tracking-widest">
+                &copy; 2026 IPM Ngluwar
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).style.display = "block";
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+</html>
